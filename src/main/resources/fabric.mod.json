@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mobtribes",
+  "version": "0.6.1",
+  "name": "Mob Tribes",
+  "environment": "*",
+  "entrypoints": { "main": ["mod.tribes.Tribes"] },
+  "mixins": ["mobtribes.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.10", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
